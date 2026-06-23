@@ -1,0 +1,54 @@
+{
+  "common": {
+    "loading": "Ana jira...",
+    "error": "Kuskure",
+    "success": "Nasara",
+    "cancel": "Soke",
+    "confirm": "Tabbata",
+    "save": "Ajiye",
+    "delete": "Gida",
+    "edit": "Baje",
+    "view": "Duba",
+    "submit": "Aika",
+    "next": "Gida",
+    "back": "Koma",
+    "close": "Rufe",
+    "tryAgain": "Sake gwaba",
+    "noConnection": "Babu haɗin intanet"
+  },
+  "verification": {
+    "phone": "Wayar tabbatacce",
+    "id": "ID tabbatacce",
+    "trade": "Kasuwa tabbatacce"
+  },
+  "status": {
+    "pending": "Ana jira",
+    "active": "Aiki",
+    "inactive": "Babu aiki",
+    "suspended": "Tsayawa",
+    "verified": "Tabbatacce",
+    "unverified": "Ba tabbatacce"
+  },
+  "vendor": {
+    "rating": "Daraja",
+    "distance": "Taimakon",
+    "category": "Nau'i",
+    "viewProfile": "Duba Bayani",
+    "contactVendor": "Tuntuɓa Mai sida"
+  },
+  "auth": {
+    "login": "Shiga",
+    "logout": "Fita",
+    "enterPhone": "Saita nombar wayarki",
+    "verifyOTP": "Tabbatar OTP",
+    "enterOTP": "Saita lambar 6",
+    "resendOTP": "Sake Aika Lambar",
+    "createAccount": "Ƙirƙiri Akaunt",
+    "haveAccount": "Kawai ƙirƙira ƙirƙire akaunti?",
+    "noAccount": "Ba ka da akaunt ba?"
+  },
+  "emptyState": {
+    "noResults": "Babu sakamakon",
+    "tryAgain": "Tabbata sake gwaba"
+  }
+}

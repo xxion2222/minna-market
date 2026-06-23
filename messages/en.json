@@ -1,0 +1,54 @@
+{
+  "common": {
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "save": "Save",
+    "delete": "Delete",
+    "edit": "Edit",
+    "view": "View",
+    "submit": "Submit",
+    "next": "Next",
+    "back": "Back",
+    "close": "Close",
+    "tryAgain": "Try Again",
+    "noConnection": "No internet connection"
+  },
+  "verification": {
+    "phone": "Phone Verified",
+    "id": "ID Verified",
+    "trade": "Trade Verified"
+  },
+  "status": {
+    "pending": "Pending",
+    "active": "Active",
+    "inactive": "Inactive",
+    "suspended": "Suspended",
+    "verified": "Verified",
+    "unverified": "Unverified"
+  },
+  "vendor": {
+    "rating": "Rating",
+    "distance": "Distance",
+    "category": "Category",
+    "viewProfile": "View Profile",
+    "contactVendor": "Contact Vendor"
+  },
+  "auth": {
+    "login": "Login",
+    "logout": "Logout",
+    "enterPhone": "Enter your phone number",
+    "verifyOTP": "Verify OTP",
+    "enterOTP": "Enter 6-digit code",
+    "resendOTP": "Resend Code",
+    "createAccount": "Create Account",
+    "haveAccount": "Already have an account?",
+    "noAccount": "Don't have an account?"
+  },
+  "emptyState": {
+    "noResults": "No results found",
+    "tryAgain": "Please try again"
+  }
+}
